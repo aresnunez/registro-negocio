@@ -108,18 +108,19 @@
     </div>
   </div>
   <script>
-    const productos = {
-      "Chuleta normal c/tajadas": 110, "Chuleta Barbacoa c/tajadas": 140,
-      "Chuleta normal c/papas": 115, "Chuleta Barbacoa c/papas": 145,
-      "Pierna con tajadas": 100, "Pierna con papas": 105,
-      "Pechuga con tajadas": 115, "Pechuga con papas": 120,
-      "Medio pollo": 120, "Pollo entero": 235,
-      "Hamburguesa normal": 110, "Hamburguesa doble": 140,
-      "Alitas de 4": 120, "Alitas de 6": 145, "Alitas de 8": 185, "Alitas de 10": 215, "Alitas de 12": 260,
-      "Tacos de pollo": 75, "Tajada pequeña": 30, "Tajada grande": 60,
-      "Papa pequeña": 35, "Papa grande": 70,
-      "Papas preparadas": 100
-    };
+const productos = {
+    "Chuleta normal c/tajadas": 110, "Chuleta Barbacoa c/tajadas": 140,
+    "Chuleta normal c/papas": 115, "Chuleta Barbacoa c/papas": 145,
+    "Pierna con tajadas": 105, "Pierna con papas": 110,
+    "Pechuga con tajadas": 120, "Pechuga con papas": 125,
+    "Medio pollo": 125, "Pollo entero": 240,
+    "Hamburguesa normal": 120, "Hamburguesa doble": 150,
+    "Alitas de 4": 120, "Alitas de 6": 145, "Alitas de 8": 185,
+    "Alitas de 10": 225, "Alitas de 12": 260,
+    "Tacos de pollo": 80, "Tajada pequeña": 30, "Tajada grande": 60,
+    "Papa pequeña": 35, "Papa grande": 70,
+    "Papas preparadas": 100
+};
     let ventas = [];
     function cargarProductos() {
       const select = document.getElementById('producto');
